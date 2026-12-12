@@ -17,7 +17,7 @@ reponame="semaphoreui"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/semaphoreui/semaphore
-APP_VERSION=v2.15.0
+APP_VERSION=v2.20.24
 
 # Create a new empty container image
 container=$(buildah from scratch)
